@@ -42,10 +42,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/rmiser/chatmix"
-Documentation = "https://github.com/rmiser/chatmix/tree/main/chatmix-trainer"
-Repository = "https://github.com/rmiser/chatmix"
-Issues = "https://github.com/rmiser/chatmix/issues"
+Homepage = "https://github.com/opentechcommunity/chatmix-trainer"
+Documentation = "https://github.com/opentechcommunity/chatmix-trainer/tree/master"
+Repository = "https://github.com/opentechcommunity/chatmix-trainer"
+Issues = "https://github.com/opentechcommunity/chatmix-trainer/issues"
 
 [project.scripts]
 chatmix-train = "chatmix_trainer.cli:main"

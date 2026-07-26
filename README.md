@@ -585,8 +585,8 @@ pip install chatmix-trainer[faiss]
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/chatmix.git
-cd chatmix/chatmix-trainer
+git clone https://github.com/opentechcommunity/chatmix-trainer.git
+cd chatmix-trainer
 
 # Create virtual environment with uv
 uv venv
@@ -655,16 +655,16 @@ A: Yes! MIT license allows commercial use.
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
-Contributions are welcome! Please see [CONTRIBUTING.md](https://github.com/rmiser/chatmix/blob/main/CONTRIBUTING.md) for guidelines.
+Contributions are welcome! Please open an issue or pull request on GitHub.
 
 ### Development Setup
 
 ```bash
 # Clone repository
-git clone https://github.com/rmiser/chatmix.git
-cd chatmix/chatmix-trainer
+git clone https://github.com/opentechcommunity/chatmix-trainer.git
+cd chatmix-trainer
 
 # Create virtual environment
 python -m venv venv
@@ -690,7 +690,7 @@ ruff format .
 
 ## License
 
-MIT License - see [LICENSE](https://github.com/rmiser/chatmix/blob/main/LICENSE) for details.
+MIT License - see [LICENSE](https://github.com/opentechcommunity/chatmix-trainer/blob/master/LICENSE) for details.
 
 Free for personal and commercial use.
 

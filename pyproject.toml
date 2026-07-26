@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "chatmix-trainer"
-version = "0.1.0"
+version = "0.1.1"
 description = "Train retrieval-based chatbots from structured data"
 readme = "README.md"
 license = "MIT"
@@ -43,7 +43,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://github.com/opentechcommunity/chatmix-trainer"
-Documentation = "https://github.com/opentechcommunity/chatmix-trainer/tree/master"
+Documentation = "https://github.com/opentechcommunity/chatmix-trainer#readme"
 Repository = "https://github.com/opentechcommunity/chatmix-trainer"
 Issues = "https://github.com/opentechcommunity/chatmix-trainer/issues"
 

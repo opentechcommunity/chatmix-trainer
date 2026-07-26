@@ -725,8 +725,8 @@ If you find chatmix-trainer useful:
 ## Stats
 
 ![PyPI Downloads](https://img.shields.io/pypi/dm/chatmix-trainer)
-![GitHub Stars](https://img.shields.io/github/stars/rmiser/chatmix?style=social)
-![GitHub Issues](https://img.shields.io/github/issues/rmiser/chatmix)
+![GitHub Stars](https://img.shields.io/github/stars/opentechcommunity/chatmix-trainer?style=social)
+![GitHub Issues](https://img.shields.io/github/issues/opentechcommunity/chatmix-trainer)
 
 ---
 
